@@ -1,0 +1,16 @@
+2025-11-01 20:29:53 - Logger створений.
+2025-11-01 20:29:53 - Запуск програми.
+2025-11-01 20:30:21 - DbManager створений.
+2025-11-01 20:30:21 - Підключення до БД: Data Source=MyDB;Initial Catalog=Test;Integrated Security=True
+2025-11-01 20:30:30 - DocumentSaver створений.
+2025-11-01 20:30:30 - Документ 'example_document.txt' збережено за шляхом: C:\Users\user\Documents\коледж\КПЗ\lab3\lab3\bin\Debug\example_document.txt
+2025-11-01 20:30:42 - Користувач натиснув кнопку 'Додати запис у лог'.
+2025-11-01 20:30:57 - Завершення програми.
+2025-11-01 20:33:47 - Logger створений.
+2025-11-01 20:33:47 - Запуск програми.
+2025-11-01 20:33:49 - DbManager створений.
+2025-11-01 20:33:49 - Підключення до БД: Data Source=MyDB;Initial Catalog=Test;Integrated Security=True
+2025-11-01 20:33:52 - DocumentSaver створений.
+2025-11-01 20:33:52 - Документ 'example_document.txt' збережено за шляхом: C:\Users\user\Documents\коледж\КПЗ\lab3\lab3\bin\Debug\example_document.txt
+2025-11-01 20:33:56 - Користувач натиснув кнопку 'Додати запис у лог'.
+2025-11-01 20:34:12 - Завершення програми.
